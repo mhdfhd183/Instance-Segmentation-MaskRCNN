@@ -1,0 +1,19 @@
+# Model checkpoints
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.weights
+
+# Model checkpoint directories
+**/efficientnetv2_model_checkpoints/
+**/checkpoints/
+**/weights/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
